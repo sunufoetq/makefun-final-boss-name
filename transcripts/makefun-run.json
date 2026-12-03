@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "competition": "u-shino-name-the-final-boss-bba81f6d",
+  "competition_url": "https://make.fun/bounty/u-shino-name-the-final-boss-bba81f6d",
+  "repo": "https://github.com/sunufoetq/makefun-final-boss-name",
+  "wallet": "anjjfPy4gGToX2Lmap97SaM6pcw2zZkfpMpKSQs4k67",
+  "make_fun_account": "@kk-ooo",
+  "agent": "Muse browser agent",
+  "built_on": "2026-12-03",
+  "entry": "Karen, Manager of the Void",
+  "sessions": [
+    {
+      "file": "transcripts/session.md",
+      "description": "Written record of the agent session that built this entry: read the bounty requirements, signed in to make.fun and GitHub, created this repo, wrote main.py, LICENSE, README.md, About metadata and this transcript through the GitHub web UI."
+    }
+  ],
+  "notes": "No terminal or CLI was used in this session; files were created through the GitHub web UI. main.py writes exactly the entry text to /output/entry.txt with no trailing newline."
+}
